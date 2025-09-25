@@ -1,0 +1,5 @@
+1. Sarah Johnson - Marketing Manager (sarah@techcorp.com)
+2. Mike Chen - Chief Technology Officer (mike@techcorp.com)
+3. Lisa Rodriguez - IT Security Specialist (lisa@techcorp.com)
+4. John Smith - Sales Director (john@techcorp.com)
+5. Amy Wilson - Software Developer (amy@techcorp.com)

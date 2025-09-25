@@ -1,0 +1,6 @@
+1. Patricia Williams - HR Director (patricia@bigcorp.com)
+2. Robert Johnson - Chief Information Officer (robert@bigcorp.com)
+3. Mary Garcia - Network Administrator (mary@bigcorp.com)
+4. James Martinez - VP of Operations (james@bigcorp.com)
+5. Linda Anderson - IT Manager (linda@bigcorp.com)
+6. Michael Taylor - Security Analyst (michael@bigcorp.com)
