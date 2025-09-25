@@ -1,0 +1,35 @@
+{
+  "name": "extract_company_info",
+  "description": "Extract structured information about a company from text",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "company_name": {
+        "type": "string",
+        "description": "Official company name"
+      },
+      "industry": {
+        "type": "string",
+        "description": "What industry/sector the company is in"
+      },
+      "key_products": {
+        "type": "array",
+        "items": {"type": "string"},
+        "maxItems": 3,
+        "description": "Main products or services (max 3)"
+      },
+      "technologies_mentioned": {
+        "type": "array",
+        "items": {"type": "string"},
+        "description": "Technologies, programming languages, or tools mentioned"
+      },
+      "confidence_score": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100,
+        "description": "How confident we are in the extracted data"
+      }
+    },
+    "required": ["company_name", "industry", "key_products", "technologies_mentioned", "confidence_score"]
+  }
+}

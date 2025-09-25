@@ -1,0 +1,34 @@
+{
+  "name": "analyze_it_contact",
+  "description": "Analyze contacts to find the best IT decision maker",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "best_contact_id": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "The ID of the best IT contact (1-based index)"
+      },
+      "confidence_score": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100,
+        "description": "How confident we are in this choice (0-100)"
+      },
+      "is_it_contact_found": {
+        "type": "boolean",
+        "description": "Did we find a good IT decision maker?"
+      },
+      "reasoning": {
+        "type": "string",
+        "description": "Why we chose this person"
+      },
+      "it_keywords_found": {
+        "type": "array",
+        "items": {"type": "string"},
+        "description": "IT-related words found in their titles"
+      }
+    },
+    "required": ["best_contact_id", "confidence_score", "is_it_contact_found", "reasoning", "it_keywords_found"]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "filter_content",
+  "description": "Check if content should be allowed or blocked based on profanity/inappropriate language",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "allowed": {
+        "type": "string",
+        "enum": ["yes", "no"],
+        "description": "Should this content be allowed? 'yes' for clean content, 'no' for inappropriate content"
+      },
+      "confidence": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100,
+        "description": "How confident are you in this decision (0-100)?"
+      }
+    },
+    "required": ["allowed", "confidence"]
+  }
+}

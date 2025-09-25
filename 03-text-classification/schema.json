@@ -1,0 +1,41 @@
+{
+  "name": "classify_feedback",
+  "description": "Classify customer feedback into categories",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "enum": ["bug_report", "feature_request", "complaint", "praise", "question"],
+        "description": "Main category of the feedback"
+      },
+      "priority": {
+        "type": "string",
+        "enum": ["low", "medium", "high", "critical"],
+        "description": "How urgent this feedback is"
+      },
+      "sentiment": {
+        "type": "string",
+        "enum": ["positive", "neutral", "negative"],
+        "description": "Overall emotional tone"
+      },
+      "confidence": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100,
+        "description": "How confident we are in this classification"
+      },
+      "key_topics": {
+        "type": "array",
+        "items": {"type": "string"},
+        "maxItems": 3,
+        "description": "Main topics mentioned (max 3)"
+      },
+      "action_needed": {
+        "type": "boolean",
+        "description": "Does this require immediate action?"
+      }
+    },
+    "required": ["category", "priority", "sentiment", "confidence", "key_topics", "action_needed"]
+  }
+}

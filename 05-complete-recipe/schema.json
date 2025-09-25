@@ -1,0 +1,40 @@
+{
+  "name": "analyze_product",
+  "description": "Comprehensive product analysis with all data types",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "product_name": {
+        "type": "string",
+        "description": "The product name"
+      },
+      "price_cents": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Price in cents (e.g., 2499 for $24.99)"
+      },
+      "rating": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 5.0,
+        "description": "Average rating (0.0 to 5.0)"
+      },
+      "in_stock": {
+        "type": "boolean",
+        "description": "Is the product currently available?"
+      },
+      "category": {
+        "type": "string",
+        "enum": ["electronics", "clothing", "home", "books", "sports", "other"],
+        "description": "Product category"
+      },
+      "tags": {
+        "type": "array",
+        "items": {"type": "string"},
+        "maxItems": 5,
+        "description": "Product tags (max 5)"
+      }
+    },
+    "required": ["product_name", "price_cents", "in_stock", "category", "tags"]
+  }
+}
